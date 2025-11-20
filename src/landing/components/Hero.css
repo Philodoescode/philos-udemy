@@ -1,0 +1,22 @@
+.hero-container {
+    position:  relative;
+    width: 100%;
+    text-align: left;
+    overflow: hidden;
+}
+
+.hero-image {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+}
+
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+    color: white;
+    max-width: 600px;
+}
