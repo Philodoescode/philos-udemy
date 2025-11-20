@@ -50,6 +50,7 @@ export default function CourseSlider() {
   return (
     <div style={{ padding: '20px' }}>
         <h2>Learn essential career and life skills</h2>
+        <p>Udemy helps you build in-demand skills fast and advance your career in a changing job market.</p>
         <Splide
           options={{
             perPage: 3,
